@@ -1,0 +1,137 @@
+/* ========================================
+   БАЗОВЫЕ СТИЛИ И ПЕРЕУСТАНОВКА
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   СТИЛИ ТЕЛА ДОКУМЕНТА
+   ======================================== */
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Фиолетовый градиент */
+    color: #333;
+    line-height: 1.8; /* Увеличенный межстрочный интервал для читаемости */
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* ========================================
+   ЗАГОЛОВКИ
+   ======================================== */
+h1 {
+    font-family: 'Playfair Display', serif; /* Элегантный шрифт для заголовков */
+    font-size: 3em;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Тень для выразительности */
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* ========================================
+   ПАРАГРАФЫ И ССЫЛКИ
+   ======================================== */
+p {
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease; /* Плавный переход при наведении */
+}
+
+a:hover {
+    color: #764ba2; /* Изменение цвета при наведении мыши */
+    text-decoration: underline;
+}
+
+/* ========================================
+   ОСНОВНОЙ БЛОК КОНТЕНТА
+   ======================================== */
+.highlight {
+    background: #fff; /* Белый фон для контраста */
+    border-left: 6px solid #667eea; /* Левая цветная граница */
+    border-radius: 8px; /* Скругленные углы */
+    padding: 30px; /* Внутренние отступы */
+    margin: 30px auto; /* Внешние отступы и центрирование */
+    max-width: 800px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Тень для глубины */
+}
+
+/* ========================================
+   ВАЖНЫЙ ТЕКСТ (ВЫДЕЛЕНИЕ)
+   ======================================== */
+.important {
+    color: #e74c3c; /* Красный цвет */
+    font-weight: 700; /* Жирный текст */
+    font-style: italic; /* Курсив */
+    text-indent: 20px; /* Отступ первой строки */
+    background: rgba(231, 76, 60, 0.1); /* Светлый красный фон */
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+/* ========================================
+   СТИЛИЗОВАННЫЙ СПИСОК
+   ======================================== */
+.styled {
+    list-style: none; /* Убираем стандартные маркеры */
+    padding-left: 0;
+    margin-top: 20px;
+}
+
+.styled li {
+    padding: 12px 0;
+    padding-left: 30px; /* Место для кастомного маркера */
+    position: relative;
+    color: #555;
+}
+
+.styled li:before {
+    content: "✓"; /* Кастомный маркер (галочка) */
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* ========================================
+   РАЗДЕЛИТЕЛЬ (ЛИНИЯ)
+   ======================================== */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #fff, transparent); /* Градиентная линия */
+    margin: 50px auto !important;
+    width: 60% !important;
+}
+
+/* ========================================
+   НИЖНИЙ ТЕКСТ (ПОДПИСЬ)
+   ======================================== */
+.footer-text {
+    text-align: center;
+    font-size: 0.9em;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1); /* Полупрозрачный белый фон */
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 30px auto;
+    backdrop-filter: blur(10px); /* Размытие фона позади блока */
+}
